@@ -1,0 +1,16 @@
+# Datasets
+data/
+dataset/
+
+# Segmentation module
+Segmentation/
+
+# Model weights
+*.pth
+
+# Python junk
+__pycache__/
+.ipynb_checkpoints/
+
+# Environment
+venv/
